@@ -192,7 +192,7 @@ Finally, results are sorted by revenue in descending order. If two events have t
 
 ## Viva Video
 
-**Video submission link:** (https://drawsql.app/teams/mr-abiduuu/diagrams/event-hive)
+**Video submission link:** [Viva_Questions_Answers](https://drive.google.com/drive/folders/1s2sxCJul0pwFf71Ap58fF4OkTreZ13Rc?usp=drive_link)
 
 Paste your Google Drive or YouTube video link here.
 
